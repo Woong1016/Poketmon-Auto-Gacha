@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 320,
-  "updatedAt": "2026-11-28T19:58:01.835Z",
+  "totalPulls": 321,
+  "updatedAt": "2026-11-29T01:11:40.821Z",
   "lastPull": {
-    "id": 98,
-    "name": "krabby",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/98.png",
+    "id": 998,
+    "name": "baxcalibur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
     "types": [
-      "water"
+      "dragon",
+      "ice"
     ],
-    "totalStats": 325,
-    "grade": "N",
-    "pulledAt": "2026-11-28T19:58:01.835Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-11-29T01:11:40.821Z"
   },
   "pulls": [
+    {
+      "id": 998,
+      "name": "baxcalibur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-11-29T01:11:40.821Z"
+    },
     {
       "id": 98,
       "name": "krabby",
@@ -117,18 +130,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-11-26T02:12:04.176Z"
-    },
-    {
-      "id": 426,
-      "name": "drifblim",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/426.png",
-      "types": [
-        "ghost",
-        "flying"
-      ],
-      "totalStats": 498,
-      "grade": "R",
-      "pulledAt": "2026-11-25T19:06:36.097Z"
     }
   ],
   "pokemon": {
@@ -4167,6 +4168,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-13T15:51:48.631Z",
       "lastPulledAt": "2026-10-13T15:51:48.631Z"
+    },
+    "998": {
+      "id": 998,
+      "name": "baxcalibur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+      "types": [
+        "dragon",
+        "ice"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-11-29T01:11:40.821Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T01:11:40.821Z",
+      "lastPulledAt": "2026-11-29T01:11:40.821Z"
     },
     "1001": {
       "id": 1001,

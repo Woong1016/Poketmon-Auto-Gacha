@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 325,
-  "updatedAt": "2026-11-30T04:27:48.356Z",
+  "totalPulls": 326,
+  "updatedAt": "2026-11-30T16:03:20.244Z",
   "lastPull": {
-    "id": 197,
-    "name": "umbreon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/197.png",
+    "id": 199,
+    "name": "slowking",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
     "types": [
-      "dark"
+      "water",
+      "psychic"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-11-30T04:27:48.356Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-11-30T16:03:20.244Z"
   },
   "pulls": [
+    {
+      "id": 199,
+      "name": "slowking",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-30T16:03:20.244Z"
+    },
     {
       "id": 197,
       "name": "umbreon",
@@ -116,17 +129,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-11-27T21:06:54.576Z"
-    },
-    {
-      "id": 242,
-      "name": "blissey",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-11-27T12:00:09.026Z"
     }
   ],
   "pokemon": {
@@ -1002,10 +1004,10 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-11-19T01:11:41.227Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-19T01:11:41.227Z",
-      "lastPulledAt": "2026-11-19T01:11:41.227Z"
+      "lastPulledAt": "2026-11-30T16:03:20.244Z"
     },
     "210": {
       "id": 210,

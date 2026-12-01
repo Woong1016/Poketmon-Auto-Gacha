@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 326,
-  "updatedAt": "2026-11-30T16:03:20.244Z",
+  "totalPulls": 327,
+  "updatedAt": "2026-12-01T06:50:38.846Z",
   "lastPull": {
-    "id": 199,
-    "name": "slowking",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
+    "id": 18,
+    "name": "pidgeot",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
     "types": [
-      "water",
-      "psychic"
+      "normal",
+      "flying"
     ],
-    "totalStats": 490,
+    "totalStats": 479,
     "grade": "R",
-    "pulledAt": "2026-11-30T16:03:20.244Z"
+    "pulledAt": "2026-12-01T06:50:38.846Z"
   },
   "pulls": [
+    {
+      "id": 18,
+      "name": "pidgeot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 479,
+      "grade": "R",
+      "pulledAt": "2026-12-01T06:50:38.846Z"
+    },
     {
       "id": 199,
       "name": "slowking",
@@ -117,18 +129,6 @@
       "totalStats": 365,
       "grade": "N",
       "pulledAt": "2026-11-28T03:18:30.123Z"
-    },
-    {
-      "id": 304,
-      "name": "aron",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png",
-      "types": [
-        "steel",
-        "rock"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-11-27T21:06:54.576Z"
     }
   ],
   "pokemon": {
@@ -227,6 +227,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T15:55:10.123Z",
       "lastPulledAt": "2026-10-24T15:55:10.123Z"
+    },
+    "18": {
+      "id": 18,
+      "name": "pidgeot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 479,
+      "grade": "R",
+      "pulledAt": "2026-12-01T06:50:38.846Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-01T06:50:38.846Z",
+      "lastPulledAt": "2026-12-01T06:50:38.846Z"
     },
     "19": {
       "id": 19,

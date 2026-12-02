@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 327,
-  "updatedAt": "2026-12-01T06:50:38.846Z",
+  "totalPulls": 328,
+  "updatedAt": "2026-12-02T04:16:00.759Z",
   "lastPull": {
-    "id": 18,
-    "name": "pidgeot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+    "id": 537,
+    "name": "seismitoad",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
     "types": [
-      "normal",
-      "flying"
+      "water",
+      "ground"
     ],
-    "totalStats": 479,
-    "grade": "R",
-    "pulledAt": "2026-12-01T06:50:38.846Z"
+    "totalStats": 509,
+    "grade": "SR",
+    "pulledAt": "2026-12-02T04:16:00.759Z"
   },
   "pulls": [
+    {
+      "id": 537,
+      "name": "seismitoad",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 509,
+      "grade": "SR",
+      "pulledAt": "2026-12-02T04:16:00.759Z"
+    },
     {
       "id": 18,
       "name": "pidgeot",
@@ -118,17 +130,6 @@
       "totalStats": 260,
       "grade": "N",
       "pulledAt": "2026-11-28T12:03:24.617Z"
-    },
-    {
-      "id": 30,
-      "name": "nidorina",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/30.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 365,
-      "grade": "N",
-      "pulledAt": "2026-11-28T03:18:30.123Z"
     }
   ],
   "pokemon": {
@@ -2385,10 +2386,10 @@
       "totalStats": 509,
       "grade": "SR",
       "pulledAt": "2026-10-18T00:55:33.821Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-18T00:55:33.821Z",
-      "lastPulledAt": "2026-10-21T22:46:23.830Z"
+      "lastPulledAt": "2026-12-02T04:16:00.759Z"
     },
     "543": {
       "id": 543,

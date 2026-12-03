@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 328,
-  "updatedAt": "2026-12-02T04:16:00.759Z",
+  "totalPulls": 329,
+  "updatedAt": "2026-12-03T04:01:32.763Z",
   "lastPull": {
-    "id": 537,
-    "name": "seismitoad",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
+    "id": 581,
+    "name": "swanna",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png",
     "types": [
       "water",
-      "ground"
+      "flying"
     ],
-    "totalStats": 509,
-    "grade": "SR",
-    "pulledAt": "2026-12-02T04:16:00.759Z"
+    "totalStats": 473,
+    "grade": "R",
+    "pulledAt": "2026-12-03T04:01:32.763Z"
   },
   "pulls": [
+    {
+      "id": 581,
+      "name": "swanna",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 473,
+      "grade": "R",
+      "pulledAt": "2026-12-03T04:01:32.763Z"
+    },
     {
       "id": 537,
       "name": "seismitoad",
@@ -118,18 +130,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-11-28T19:58:01.835Z"
-    },
-    {
-      "id": 543,
-      "name": "venipede",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/543.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 260,
-      "grade": "N",
-      "pulledAt": "2026-11-28T12:03:24.617Z"
     }
   ],
   "pokemon": {
@@ -2527,10 +2527,10 @@
       "totalStats": 473,
       "grade": "R",
       "pulledAt": "2026-09-20T22:21:42.070Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T22:21:42.070Z",
-      "lastPulledAt": "2026-09-20T22:21:42.070Z"
+      "lastPulledAt": "2026-12-03T04:01:32.763Z"
     },
     "582": {
       "id": 582,

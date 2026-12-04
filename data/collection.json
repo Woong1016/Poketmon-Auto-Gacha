@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 331,
-  "updatedAt": "2026-12-04T14:01:39.401Z",
+  "totalPulls": 332,
+  "updatedAt": "2026-12-04T21:59:08.757Z",
   "lastPull": {
-    "id": 724,
-    "name": "decidueye",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png",
+    "id": 616,
+    "name": "shelmet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png",
     "types": [
-      "grass",
-      "ghost"
+      "bug"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-04T14:01:39.401Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-04T21:59:08.757Z"
   },
   "pulls": [
+    {
+      "id": 616,
+      "name": "shelmet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-04T21:59:08.757Z"
+    },
     {
       "id": 724,
       "name": "decidueye",
@@ -120,17 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-11-29T17:38:57.207Z"
-    },
-    {
-      "id": 409,
-      "name": "rampardos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/409.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-11-29T08:53:25.374Z"
     }
   ],
   "pokemon": {
@@ -2688,6 +2687,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T17:36:47.541Z",
       "lastPulledAt": "2026-10-23T17:36:47.541Z"
+    },
+    "616": {
+      "id": 616,
+      "name": "shelmet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-04T21:59:08.757Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T21:59:08.757Z",
+      "lastPulledAt": "2026-12-04T21:59:08.757Z"
     },
     "625": {
       "id": 625,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 332,
-  "updatedAt": "2026-12-04T21:59:08.757Z",
+  "totalPulls": 333,
+  "updatedAt": "2026-12-05T03:34:17.964Z",
   "lastPull": {
-    "id": 616,
-    "name": "shelmet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/616.png",
+    "id": 515,
+    "name": "panpour",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png",
     "types": [
-      "bug"
+      "water"
     ],
-    "totalStats": 305,
+    "totalStats": 316,
     "grade": "N",
-    "pulledAt": "2026-12-04T21:59:08.757Z"
+    "pulledAt": "2026-12-05T03:34:17.964Z"
   },
   "pulls": [
+    {
+      "id": 515,
+      "name": "panpour",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 316,
+      "grade": "N",
+      "pulledAt": "2026-12-05T03:34:17.964Z"
+    },
     {
       "id": 616,
       "name": "shelmet",
@@ -118,18 +129,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-11-29T23:20:46.726Z"
-    },
-    {
-      "id": 1018,
-      "name": "archaludon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png",
-      "types": [
-        "steel",
-        "dragon"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-11-29T17:38:57.207Z"
     }
   ],
   "pokemon": {
@@ -2359,6 +2358,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T00:11:55.810Z",
       "lastPulledAt": "2026-10-12T09:02:22.218Z"
+    },
+    "515": {
+      "id": 515,
+      "name": "panpour",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/515.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 316,
+      "grade": "N",
+      "pulledAt": "2026-12-05T03:34:17.964Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T03:34:17.964Z",
+      "lastPulledAt": "2026-12-05T03:34:17.964Z"
     },
     "516": {
       "id": 516,

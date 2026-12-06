@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 335,
-  "updatedAt": "2026-12-05T20:55:53.471Z",
+  "totalPulls": 336,
+  "updatedAt": "2026-12-06T02:13:39.534Z",
   "lastPull": {
-    "id": 138,
-    "name": "omanyte",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
+    "id": 189,
+    "name": "jumpluff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png",
     "types": [
-      "rock",
-      "water"
+      "grass",
+      "flying"
     ],
-    "totalStats": 355,
-    "grade": "N",
-    "pulledAt": "2026-12-05T20:55:53.471Z"
+    "totalStats": 460,
+    "grade": "R",
+    "pulledAt": "2026-12-06T02:13:39.534Z"
   },
   "pulls": [
+    {
+      "id": 189,
+      "name": "jumpluff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-06T02:13:39.534Z"
+    },
     {
       "id": 138,
       "name": "omanyte",
@@ -119,18 +131,6 @@
       "totalStats": 479,
       "grade": "R",
       "pulledAt": "2026-12-01T06:50:38.846Z"
-    },
-    {
-      "id": 199,
-      "name": "slowking",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/199.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-11-30T16:03:20.244Z"
     }
   ],
   "pokemon": {
@@ -1012,6 +1012,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T22:45:02.082Z",
       "lastPulledAt": "2026-10-01T21:15:45.664Z"
+    },
+    "189": {
+      "id": 189,
+      "name": "jumpluff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-06T02:13:39.534Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T02:13:39.534Z",
+      "lastPulledAt": "2026-12-06T02:13:39.534Z"
     },
     "196": {
       "id": 196,

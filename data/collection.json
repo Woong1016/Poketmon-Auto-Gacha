@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 337,
-  "updatedAt": "2026-12-06T10:35:49.732Z",
+  "totalPulls": 338,
+  "updatedAt": "2026-12-06T18:52:39.905Z",
   "lastPull": {
-    "id": 936,
-    "name": "armarouge",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
+    "id": 1006,
+    "name": "iron-valiant",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
     "types": [
-      "fire",
-      "psychic"
+      "fairy",
+      "fighting"
     ],
-    "totalStats": 525,
+    "totalStats": 590,
     "grade": "SR",
-    "pulledAt": "2026-12-06T10:35:49.732Z"
+    "pulledAt": "2026-12-06T18:52:39.905Z"
   },
   "pulls": [
+    {
+      "id": 1006,
+      "name": "iron-valiant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
+      "types": [
+        "fairy",
+        "fighting"
+      ],
+      "totalStats": 590,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T18:52:39.905Z"
+    },
     {
       "id": 936,
       "name": "armarouge",
@@ -119,18 +131,6 @@
       "totalStats": 473,
       "grade": "R",
       "pulledAt": "2026-12-03T04:01:32.763Z"
-    },
-    {
-      "id": 537,
-      "name": "seismitoad",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/537.png",
-      "types": [
-        "water",
-        "ground"
-      ],
-      "totalStats": 509,
-      "grade": "SR",
-      "pulledAt": "2026-12-02T04:16:00.759Z"
     }
   ],
   "pokemon": {
@@ -4373,6 +4373,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T08:19:36.509Z",
       "lastPulledAt": "2026-10-04T08:19:36.509Z"
+    },
+    "1006": {
+      "id": 1006,
+      "name": "iron-valiant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
+      "types": [
+        "fairy",
+        "fighting"
+      ],
+      "totalStats": 590,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T18:52:39.905Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T18:52:39.905Z",
+      "lastPulledAt": "2026-12-06T18:52:39.905Z"
     },
     "1012": {
       "id": 1012,

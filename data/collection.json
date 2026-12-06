@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 336,
-  "updatedAt": "2026-12-06T02:13:39.534Z",
+  "totalPulls": 337,
+  "updatedAt": "2026-12-06T10:35:49.732Z",
   "lastPull": {
-    "id": 189,
-    "name": "jumpluff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png",
+    "id": 936,
+    "name": "armarouge",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
     "types": [
-      "grass",
-      "flying"
+      "fire",
+      "psychic"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-06T02:13:39.534Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-06T10:35:49.732Z"
   },
   "pulls": [
+    {
+      "id": 936,
+      "name": "armarouge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
+      "types": [
+        "fire",
+        "psychic"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T10:35:49.732Z"
+    },
     {
       "id": 189,
       "name": "jumpluff",
@@ -119,18 +131,6 @@
       "totalStats": 509,
       "grade": "SR",
       "pulledAt": "2026-12-02T04:16:00.759Z"
-    },
-    {
-      "id": 18,
-      "name": "pidgeot",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 479,
-      "grade": "R",
-      "pulledAt": "2026-12-01T06:50:38.846Z"
     }
   ],
   "pokemon": {
@@ -4008,6 +4008,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T23:46:35.942Z",
       "lastPulledAt": "2026-10-18T23:46:35.942Z"
+    },
+    "936": {
+      "id": 936,
+      "name": "armarouge",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
+      "types": [
+        "fire",
+        "psychic"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T10:35:49.732Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T10:35:49.732Z",
+      "lastPulledAt": "2026-12-06T10:35:49.732Z"
     },
     "937": {
       "id": 937,

@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 338,
-  "updatedAt": "2026-12-06T18:52:39.905Z",
+  "totalPulls": 339,
+  "updatedAt": "2026-12-07T01:06:22.847Z",
   "lastPull": {
-    "id": 1006,
-    "name": "iron-valiant",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
+    "id": 146,
+    "name": "moltres",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
     "types": [
-      "fairy",
-      "fighting"
+      "fire",
+      "flying"
     ],
-    "totalStats": 590,
+    "totalStats": 580,
     "grade": "SR",
-    "pulledAt": "2026-12-06T18:52:39.905Z"
+    "pulledAt": "2026-12-07T01:06:22.847Z"
   },
   "pulls": [
+    {
+      "id": 146,
+      "name": "moltres",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T01:06:22.847Z"
+    },
     {
       "id": 1006,
       "name": "iron-valiant",
@@ -119,18 +131,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-04T05:10:31.019Z"
-    },
-    {
-      "id": 581,
-      "name": "swanna",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/581.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 473,
-      "grade": "R",
-      "pulledAt": "2026-12-03T04:01:32.763Z"
     }
   ],
   "pokemon": {
@@ -813,6 +813,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T06:10:19.855Z",
       "lastPulledAt": "2026-09-28T06:10:19.855Z"
+    },
+    "146": {
+      "id": 146,
+      "name": "moltres",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T01:06:22.847Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T01:06:22.847Z",
+      "lastPulledAt": "2026-12-07T01:06:22.847Z"
     },
     "147": {
       "id": 147,

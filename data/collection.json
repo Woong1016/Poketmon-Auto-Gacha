@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 340,
-  "updatedAt": "2026-12-07T09:49:10.791Z",
+  "totalPulls": 341,
+  "updatedAt": "2026-12-07T23:28:27.940Z",
   "lastPull": {
-    "id": 867,
-    "name": "runerigus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
+    "id": 769,
+    "name": "sandygast",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png",
     "types": [
-      "ground",
-      "ghost"
+      "ghost",
+      "ground"
     ],
-    "totalStats": 483,
-    "grade": "R",
-    "pulledAt": "2026-12-07T09:49:10.791Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-07T23:28:27.940Z"
   },
   "pulls": [
+    {
+      "id": 769,
+      "name": "sandygast",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png",
+      "types": [
+        "ghost",
+        "ground"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-07T23:28:27.940Z"
+    },
     {
       "id": 867,
       "name": "runerigus",
@@ -119,18 +131,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-04T21:59:08.757Z"
-    },
-    {
-      "id": 724,
-      "name": "decidueye",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/724.png",
-      "types": [
-        "grass",
-        "ghost"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-04T14:01:39.401Z"
     }
   ],
   "pokemon": {
@@ -3448,6 +3448,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T14:13:16.972Z",
       "lastPulledAt": "2026-10-04T14:13:16.972Z"
+    },
+    "769": {
+      "id": 769,
+      "name": "sandygast",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png",
+      "types": [
+        "ghost",
+        "ground"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-07T23:28:27.940Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T23:28:27.940Z",
+      "lastPulledAt": "2026-12-07T23:28:27.940Z"
     },
     "770": {
       "id": 770,

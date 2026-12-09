@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 344,
-  "updatedAt": "2026-12-09T05:30:24.043Z",
+  "totalPulls": 345,
+  "updatedAt": "2026-12-09T19:26:38.490Z",
   "lastPull": {
-    "id": 565,
-    "name": "carracosta",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
+    "id": 324,
+    "name": "torkoal",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png",
     "types": [
-      "water",
-      "rock"
+      "fire"
     ],
-    "totalStats": 495,
+    "totalStats": 470,
     "grade": "R",
-    "pulledAt": "2026-12-09T05:30:24.043Z"
+    "pulledAt": "2026-12-09T19:26:38.490Z"
   },
   "pulls": [
+    {
+      "id": 324,
+      "name": "torkoal",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-09T19:26:38.490Z"
+    },
     {
       "id": 565,
       "name": "carracosta",
@@ -121,18 +131,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-06T02:13:39.534Z"
-    },
-    {
-      "id": 138,
-      "name": "omanyte",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
-      "types": [
-        "rock",
-        "water"
-      ],
-      "totalStats": 355,
-      "grade": "N",
-      "pulledAt": "2026-12-05T20:55:53.471Z"
     }
   ],
   "pokemon": {
@@ -1620,6 +1618,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T17:50:57.437Z",
       "lastPulledAt": "2026-09-23T17:50:57.437Z"
+    },
+    "324": {
+      "id": 324,
+      "name": "torkoal",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-09T19:26:38.490Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T19:26:38.490Z",
+      "lastPulledAt": "2026-12-09T19:26:38.490Z"
     },
     "327": {
       "id": 327,

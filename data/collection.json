@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 345,
-  "updatedAt": "2026-12-09T19:26:38.490Z",
+  "totalPulls": 346,
+  "updatedAt": "2026-12-10T08:32:15.425Z",
   "lastPull": {
-    "id": 324,
-    "name": "torkoal",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png",
+    "id": 693,
+    "name": "clawitzer",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png",
     "types": [
-      "fire"
+      "water"
     ],
-    "totalStats": 470,
-    "grade": "R",
-    "pulledAt": "2026-12-09T19:26:38.490Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-10T08:32:15.425Z"
   },
   "pulls": [
+    {
+      "id": 693,
+      "name": "clawitzer",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-10T08:32:15.425Z"
+    },
     {
       "id": 324,
       "name": "torkoal",
@@ -119,18 +130,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-06T10:35:49.732Z"
-    },
-    {
-      "id": 189,
-      "name": "jumpluff",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png",
-      "types": [
-        "grass",
-        "flying"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-06T02:13:39.534Z"
     }
   ],
   "pokemon": {
@@ -3153,6 +3152,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-27T02:57:51.264Z",
       "lastPulledAt": "2026-11-27T02:57:51.264Z"
+    },
+    "693": {
+      "id": 693,
+      "name": "clawitzer",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-10T08:32:15.425Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-10T08:32:15.425Z",
+      "lastPulledAt": "2026-12-10T08:32:15.425Z"
     },
     "699": {
       "id": 699,

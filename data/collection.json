@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 346,
-  "updatedAt": "2026-12-10T08:32:15.425Z",
+  "totalPulls": 347,
+  "updatedAt": "2026-12-11T01:59:47.906Z",
   "lastPull": {
-    "id": 693,
-    "name": "clawitzer",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png",
+    "id": 875,
+    "name": "eiscue-ice",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png",
     "types": [
-      "water"
+      "ice"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-10T08:32:15.425Z"
+    "totalStats": 470,
+    "grade": "R",
+    "pulledAt": "2026-12-11T01:59:47.906Z"
   },
   "pulls": [
+    {
+      "id": 875,
+      "name": "eiscue-ice",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-11T01:59:47.906Z"
+    },
     {
       "id": 693,
       "name": "clawitzer",
@@ -118,18 +129,6 @@
       "totalStats": 590,
       "grade": "SR",
       "pulledAt": "2026-12-06T18:52:39.905Z"
-    },
-    {
-      "id": 936,
-      "name": "armarouge",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
-      "types": [
-        "fire",
-        "psychic"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T10:35:49.732Z"
     }
   ],
   "pokemon": {
@@ -3865,6 +3864,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T05:09:09.132Z",
       "lastPulledAt": "2026-10-14T05:09:09.132Z"
+    },
+    "875": {
+      "id": 875,
+      "name": "eiscue-ice",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-11T01:59:47.906Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T01:59:47.906Z",
+      "lastPulledAt": "2026-12-11T01:59:47.906Z"
     },
     "879": {
       "id": 879,

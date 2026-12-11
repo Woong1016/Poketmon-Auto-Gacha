@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 347,
-  "updatedAt": "2026-12-11T01:59:47.906Z",
+  "totalPulls": 348,
+  "updatedAt": "2026-12-11T18:00:07.149Z",
   "lastPull": {
-    "id": 875,
-    "name": "eiscue-ice",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/875.png",
+    "id": 670,
+    "name": "floette",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png",
     "types": [
-      "ice"
+      "fairy"
     ],
-    "totalStats": 470,
-    "grade": "R",
-    "pulledAt": "2026-12-11T01:59:47.906Z"
+    "totalStats": 371,
+    "grade": "N",
+    "pulledAt": "2026-12-11T18:00:07.149Z"
   },
   "pulls": [
+    {
+      "id": 670,
+      "name": "floette",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 371,
+      "grade": "N",
+      "pulledAt": "2026-12-11T18:00:07.149Z"
+    },
     {
       "id": 875,
       "name": "eiscue-ice",
@@ -117,18 +128,6 @@
       "totalStats": 580,
       "grade": "SR",
       "pulledAt": "2026-12-07T01:06:22.847Z"
-    },
-    {
-      "id": 1006,
-      "name": "iron-valiant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
-      "types": [
-        "fairy",
-        "fighting"
-      ],
-      "totalStats": 590,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T18:52:39.905Z"
     }
   ],
   "pokemon": {
@@ -3028,6 +3027,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T13:34:00.205Z",
       "lastPulledAt": "2026-11-07T13:34:00.205Z"
+    },
+    "670": {
+      "id": 670,
+      "name": "floette",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 371,
+      "grade": "N",
+      "pulledAt": "2026-12-11T18:00:07.149Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T18:00:07.149Z",
+      "lastPulledAt": "2026-12-11T18:00:07.149Z"
     },
     "671": {
       "id": 671,

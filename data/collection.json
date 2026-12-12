@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 348,
-  "updatedAt": "2026-12-11T18:00:07.149Z",
+  "totalPulls": 349,
+  "updatedAt": "2026-12-12T09:26:27.370Z",
   "lastPull": {
-    "id": 670,
-    "name": "floette",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png",
+    "id": 293,
+    "name": "whismur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
     "types": [
-      "fairy"
+      "normal"
     ],
-    "totalStats": 371,
+    "totalStats": 240,
     "grade": "N",
-    "pulledAt": "2026-12-11T18:00:07.149Z"
+    "pulledAt": "2026-12-12T09:26:27.370Z"
   },
   "pulls": [
+    {
+      "id": 293,
+      "name": "whismur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-12T09:26:27.370Z"
+    },
     {
       "id": 670,
       "name": "floette",
@@ -116,18 +127,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-12-07T09:49:10.791Z"
-    },
-    {
-      "id": 146,
-      "name": "moltres",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/146.png",
-      "types": [
-        "fire",
-        "flying"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-07T01:06:22.847Z"
     }
   ],
   "pokemon": {
@@ -1490,6 +1489,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T20:11:12.118Z",
       "lastPulledAt": "2026-11-23T20:11:12.118Z"
+    },
+    "293": {
+      "id": 293,
+      "name": "whismur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-12T09:26:27.370Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-12T09:26:27.370Z",
+      "lastPulledAt": "2026-12-12T09:26:27.370Z"
     },
     "294": {
       "id": 294,

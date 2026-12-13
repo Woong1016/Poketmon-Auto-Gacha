@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 350,
-  "updatedAt": "2026-12-13T01:27:48.267Z",
+  "totalPulls": 351,
+  "updatedAt": "2026-12-13T14:57:59.152Z",
   "lastPull": {
-    "id": 91,
-    "name": "cloyster",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+    "id": 506,
+    "name": "lillipup",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
     "types": [
-      "water",
-      "ice"
+      "normal"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-13T01:27:48.267Z"
+    "totalStats": 275,
+    "grade": "N",
+    "pulledAt": "2026-12-13T14:57:59.152Z"
   },
   "pulls": [
+    {
+      "id": 506,
+      "name": "lillipup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-12-13T14:57:59.152Z"
+    },
     {
       "id": 91,
       "name": "cloyster",
@@ -116,18 +126,6 @@
       "totalStats": 488,
       "grade": "R",
       "pulledAt": "2026-12-08T08:31:26.017Z"
-    },
-    {
-      "id": 769,
-      "name": "sandygast",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/769.png",
-      "types": [
-        "ghost",
-        "ground"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-12-07T23:28:27.940Z"
     }
   ],
   "pokemon": {
@@ -2436,6 +2434,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-12T19:00:22.799Z",
       "lastPulledAt": "2026-10-12T19:00:22.799Z"
+    },
+    "506": {
+      "id": 506,
+      "name": "lillipup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-12-13T14:57:59.152Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T14:57:59.152Z",
+      "lastPulledAt": "2026-12-13T14:57:59.152Z"
     },
     "511": {
       "id": 511,

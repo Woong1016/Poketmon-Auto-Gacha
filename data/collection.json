@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 352,
-  "updatedAt": "2026-12-14T05:34:40.929Z",
+  "totalPulls": 353,
+  "updatedAt": "2026-12-14T23:27:00.436Z",
   "lastPull": {
-    "id": 766,
-    "name": "passimian",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/766.png",
+    "id": 571,
+    "name": "zoroark",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
     "types": [
-      "fighting"
+      "dark"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-14T05:34:40.929Z"
+    "totalStats": 510,
+    "grade": "SR",
+    "pulledAt": "2026-12-14T23:27:00.436Z"
   },
   "pulls": [
+    {
+      "id": 571,
+      "name": "zoroark",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-14T23:27:00.436Z"
+    },
     {
       "id": 766,
       "name": "passimian",
@@ -114,17 +125,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-09T05:30:24.043Z"
-    },
-    {
-      "id": 157,
-      "name": "typhlosion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/157.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 534,
-      "grade": "SR",
-      "pulledAt": "2026-12-08T20:52:08.936Z"
     }
   ],
   "pokemon": {
@@ -2697,6 +2697,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-16T19:52:08.993Z",
       "lastPulledAt": "2026-11-16T19:52:08.993Z"
+    },
+    "571": {
+      "id": 571,
+      "name": "zoroark",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-14T23:27:00.436Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-14T23:27:00.436Z",
+      "lastPulledAt": "2026-12-14T23:27:00.436Z"
     },
     "581": {
       "id": 581,

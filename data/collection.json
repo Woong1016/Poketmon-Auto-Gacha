@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 353,
-  "updatedAt": "2026-12-14T23:27:00.436Z",
+  "totalPulls": 354,
+  "updatedAt": "2026-12-15T16:58:53.258Z",
   "lastPull": {
-    "id": 571,
-    "name": "zoroark",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
+    "id": 268,
+    "name": "cascoon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png",
     "types": [
-      "dark"
+      "bug"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-12-14T23:27:00.436Z"
+    "totalStats": 205,
+    "grade": "N",
+    "pulledAt": "2026-12-15T16:58:53.258Z"
   },
   "pulls": [
+    {
+      "id": 268,
+      "name": "cascoon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 205,
+      "grade": "N",
+      "pulledAt": "2026-12-15T16:58:53.258Z"
+    },
     {
       "id": 571,
       "name": "zoroark",
@@ -113,18 +124,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-09T19:26:38.490Z"
-    },
-    {
-      "id": 565,
-      "name": "carracosta",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
-      "types": [
-        "water",
-        "rock"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-09T05:30:24.043Z"
     }
   ],
   "pokemon": {
@@ -1377,6 +1376,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T03:35:09.328Z",
       "lastPulledAt": "2026-11-21T03:35:09.328Z"
+    },
+    "268": {
+      "id": 268,
+      "name": "cascoon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 205,
+      "grade": "N",
+      "pulledAt": "2026-12-15T16:58:53.258Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-15T16:58:53.258Z",
+      "lastPulledAt": "2026-12-15T16:58:53.258Z"
     },
     "272": {
       "id": 272,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 354,
-  "updatedAt": "2026-12-15T16:58:53.258Z",
+  "totalPulls": 355,
+  "updatedAt": "2026-12-16T07:59:04.742Z",
   "lastPull": {
-    "id": 268,
-    "name": "cascoon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png",
+    "id": 632,
+    "name": "durant",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png",
     "types": [
-      "bug"
+      "bug",
+      "steel"
     ],
-    "totalStats": 205,
-    "grade": "N",
-    "pulledAt": "2026-12-15T16:58:53.258Z"
+    "totalStats": 484,
+    "grade": "R",
+    "pulledAt": "2026-12-16T07:59:04.742Z"
   },
   "pulls": [
+    {
+      "id": 632,
+      "name": "durant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 484,
+      "grade": "R",
+      "pulledAt": "2026-12-16T07:59:04.742Z"
+    },
     {
       "id": 268,
       "name": "cascoon",
@@ -113,17 +126,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-10T08:32:15.425Z"
-    },
-    {
-      "id": 324,
-      "name": "torkoal",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/324.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-09T19:26:38.490Z"
     }
   ],
   "pokemon": {
@@ -2929,6 +2931,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T23:11:06.301Z",
       "lastPulledAt": "2026-10-07T06:11:28.836Z"
+    },
+    "632": {
+      "id": 632,
+      "name": "durant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 484,
+      "grade": "R",
+      "pulledAt": "2026-12-16T07:59:04.742Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T07:59:04.742Z",
+      "lastPulledAt": "2026-12-16T07:59:04.742Z"
     },
     "633": {
       "id": 633,

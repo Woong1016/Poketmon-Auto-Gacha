@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 355,
-  "updatedAt": "2026-12-16T07:59:04.742Z",
+  "totalPulls": 356,
+  "updatedAt": "2026-12-16T18:52:08.826Z",
   "lastPull": {
-    "id": 632,
-    "name": "durant",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png",
+    "id": 539,
+    "name": "sawk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
     "types": [
-      "bug",
-      "steel"
+      "fighting"
     ],
-    "totalStats": 484,
+    "totalStats": 465,
     "grade": "R",
-    "pulledAt": "2026-12-16T07:59:04.742Z"
+    "pulledAt": "2026-12-16T18:52:08.826Z"
   },
   "pulls": [
+    {
+      "id": 539,
+      "name": "sawk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-16T18:52:08.826Z"
+    },
     {
       "id": 632,
       "name": "durant",
@@ -115,17 +125,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-11T01:59:47.906Z"
-    },
-    {
-      "id": 693,
-      "name": "clawitzer",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/693.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-10T08:32:15.425Z"
     }
   ],
   "pokemon": {
@@ -2572,6 +2571,21 @@
       "fusionLevel": 1,
       "firstPulledAt": "2026-10-18T00:55:33.821Z",
       "lastPulledAt": "2026-12-02T04:16:00.759Z"
+    },
+    "539": {
+      "id": 539,
+      "name": "sawk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-16T18:52:08.826Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T18:52:08.826Z",
+      "lastPulledAt": "2026-12-16T18:52:08.826Z"
     },
     "543": {
       "id": 543,

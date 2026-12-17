@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 357,
-  "updatedAt": "2026-12-17T00:51:07.594Z",
+  "totalPulls": 358,
+  "updatedAt": "2026-12-17T07:02:37.042Z",
   "lastPull": {
-    "id": 678,
-    "name": "meowstic-male",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/678.png",
+    "id": 658,
+    "name": "greninja",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
     "types": [
-      "psychic"
+      "water",
+      "dark"
     ],
-    "totalStats": 466,
-    "grade": "R",
-    "pulledAt": "2026-12-17T00:51:07.594Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T07:02:37.042Z"
   },
   "pulls": [
+    {
+      "id": 658,
+      "name": "greninja",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T07:02:37.042Z"
+    },
     {
       "id": 678,
       "name": "meowstic-male",
@@ -114,17 +127,6 @@
       "totalStats": 240,
       "grade": "N",
       "pulledAt": "2026-12-12T09:26:27.370Z"
-    },
-    {
-      "id": 670,
-      "name": "floette",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/670.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 371,
-      "grade": "N",
-      "pulledAt": "2026-12-11T18:00:07.149Z"
     }
   ],
   "pokemon": {
@@ -3085,6 +3087,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-30T23:16:09.294Z",
       "lastPulledAt": "2026-10-30T23:16:09.294Z"
+    },
+    "658": {
+      "id": 658,
+      "name": "greninja",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T07:02:37.042Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T07:02:37.042Z",
+      "lastPulledAt": "2026-12-17T07:02:37.042Z"
     },
     "663": {
       "id": 663,

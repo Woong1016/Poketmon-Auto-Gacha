@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 360,
-  "updatedAt": "2026-12-17T19:10:35.743Z",
+  "totalPulls": 361,
+  "updatedAt": "2026-12-17T22:54:27.830Z",
   "lastPull": {
-    "id": 857,
-    "name": "hattrem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/857.png",
+    "id": 43,
+    "name": "oddish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
     "types": [
-      "psychic"
+      "grass",
+      "poison"
     ],
-    "totalStats": 370,
+    "totalStats": 320,
     "grade": "N",
-    "pulledAt": "2026-12-17T19:10:35.743Z"
+    "pulledAt": "2026-12-17T22:54:27.830Z"
   },
   "pulls": [
+    {
+      "id": 43,
+      "name": "oddish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-17T22:54:27.830Z"
+    },
     {
       "id": 857,
       "name": "hattrem",
@@ -115,17 +128,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-14T05:34:40.929Z"
-    },
-    {
-      "id": 506,
-      "name": "lillipup",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 275,
-      "grade": "N",
-      "pulledAt": "2026-12-13T14:57:59.152Z"
     }
   ],
   "pokemon": {
@@ -359,10 +361,10 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-09-26T21:35:14.219Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T21:35:14.219Z",
-      "lastPulledAt": "2026-09-26T21:35:14.219Z"
+      "lastPulledAt": "2026-12-17T22:54:27.830Z"
     },
     "46": {
       "id": 46,

@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 358,
-  "updatedAt": "2026-12-17T07:02:37.042Z",
+  "totalPulls": 359,
+  "updatedAt": "2026-12-17T14:18:43.564Z",
   "lastPull": {
-    "id": 658,
-    "name": "greninja",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
+    "id": 208,
+    "name": "steelix",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
     "types": [
-      "water",
-      "dark"
+      "steel",
+      "ground"
     ],
-    "totalStats": 530,
+    "totalStats": 510,
     "grade": "SR",
-    "pulledAt": "2026-12-17T07:02:37.042Z"
+    "pulledAt": "2026-12-17T14:18:43.564Z"
   },
   "pulls": [
+    {
+      "id": 208,
+      "name": "steelix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+      "types": [
+        "steel",
+        "ground"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T14:18:43.564Z"
+    },
     {
       "id": 658,
       "name": "greninja",
@@ -116,17 +128,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-13T01:27:48.267Z"
-    },
-    {
-      "id": 293,
-      "name": "whismur",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/293.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 240,
-      "grade": "N",
-      "pulledAt": "2026-12-12T09:26:27.370Z"
     }
   ],
   "pokemon": {
@@ -1117,6 +1118,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-19T01:11:41.227Z",
       "lastPulledAt": "2026-11-30T16:03:20.244Z"
+    },
+    "208": {
+      "id": 208,
+      "name": "steelix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+      "types": [
+        "steel",
+        "ground"
+      ],
+      "totalStats": 510,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T14:18:43.564Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T14:18:43.564Z",
+      "lastPulledAt": "2026-12-17T14:18:43.564Z"
     },
     "210": {
       "id": 210,

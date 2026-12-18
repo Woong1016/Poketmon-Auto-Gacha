@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 362,
-  "updatedAt": "2026-12-18T02:03:12.194Z",
+  "totalPulls": 363,
+  "updatedAt": "2026-12-18T08:10:26.345Z",
   "lastPull": {
-    "id": 81,
-    "name": "magnemite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
+    "id": 227,
+    "name": "skarmory",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
     "types": [
-      "electric",
-      "steel"
+      "steel",
+      "flying"
     ],
-    "totalStats": 325,
-    "grade": "N",
-    "pulledAt": "2026-12-18T02:03:12.194Z"
+    "totalStats": 465,
+    "grade": "R",
+    "pulledAt": "2026-12-18T08:10:26.345Z"
   },
   "pulls": [
+    {
+      "id": 227,
+      "name": "skarmory",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-18T08:10:26.345Z"
+    },
     {
       "id": 81,
       "name": "magnemite",
@@ -118,17 +130,6 @@
       "totalStats": 205,
       "grade": "N",
       "pulledAt": "2026-12-15T16:58:53.258Z"
-    },
-    {
-      "id": 571,
-      "name": "zoroark",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/571.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-14T23:27:00.436Z"
     }
   ],
   "pokemon": {
@@ -1246,6 +1247,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T23:08:54.221Z",
       "lastPulledAt": "2026-11-08T23:08:54.221Z"
+    },
+    "227": {
+      "id": 227,
+      "name": "skarmory",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-18T08:10:26.345Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T08:10:26.345Z",
+      "lastPulledAt": "2026-12-18T08:10:26.345Z"
     },
     "231": {
       "id": 231,

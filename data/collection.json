@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 363,
-  "updatedAt": "2026-12-18T08:10:26.345Z",
+  "totalPulls": 364,
+  "updatedAt": "2026-12-18T15:08:30.309Z",
   "lastPull": {
-    "id": 227,
-    "name": "skarmory",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
+    "id": 145,
+    "name": "zapdos",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
     "types": [
-      "steel",
+      "electric",
       "flying"
     ],
-    "totalStats": 465,
-    "grade": "R",
-    "pulledAt": "2026-12-18T08:10:26.345Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T15:08:30.309Z"
   },
   "pulls": [
+    {
+      "id": 145,
+      "name": "zapdos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T15:08:30.309Z"
+    },
     {
       "id": 227,
       "name": "skarmory",
@@ -119,17 +131,6 @@
       "totalStats": 484,
       "grade": "R",
       "pulledAt": "2026-12-16T07:59:04.742Z"
-    },
-    {
-      "id": 268,
-      "name": "cascoon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/268.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 205,
-      "grade": "N",
-      "pulledAt": "2026-12-15T16:58:53.258Z"
     }
   ],
   "pokemon": {
@@ -844,6 +845,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T06:10:19.855Z",
       "lastPulledAt": "2026-09-28T06:10:19.855Z"
+    },
+    "145": {
+      "id": 145,
+      "name": "zapdos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T15:08:30.309Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T15:08:30.309Z",
+      "lastPulledAt": "2026-12-18T15:08:30.309Z"
     },
     "146": {
       "id": 146,

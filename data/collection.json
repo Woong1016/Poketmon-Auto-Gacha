@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 365,
-  "updatedAt": "2026-12-18T19:46:10.012Z",
+  "totalPulls": 366,
+  "updatedAt": "2026-12-18T23:10:58.940Z",
   "lastPull": {
-    "id": 506,
-    "name": "lillipup",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+    "id": 491,
+    "name": "darkrai",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
     "types": [
-      "normal"
+      "dark"
     ],
-    "totalStats": 275,
-    "grade": "N",
-    "pulledAt": "2026-12-18T19:46:10.012Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-18T23:10:58.940Z"
   },
   "pulls": [
+    {
+      "id": 491,
+      "name": "darkrai",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-18T23:10:58.940Z"
+    },
     {
       "id": 506,
       "name": "lillipup",
@@ -118,17 +129,6 @@
       "totalStats": 466,
       "grade": "R",
       "pulledAt": "2026-12-17T00:51:07.594Z"
-    },
-    {
-      "id": 539,
-      "name": "sawk",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/539.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 465,
-      "grade": "R",
-      "pulledAt": "2026-12-16T18:52:08.826Z"
     }
   ],
   "pokemon": {
@@ -2481,10 +2481,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-09-22T23:47:01.477Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T23:47:01.477Z",
-      "lastPulledAt": "2026-09-22T23:47:01.477Z"
+      "lastPulledAt": "2026-12-18T23:10:58.940Z"
     },
     "497": {
       "id": 497,

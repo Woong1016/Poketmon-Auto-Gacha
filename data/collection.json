@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 367,
-  "updatedAt": "2026-12-19T02:21:22.580Z",
+  "totalPulls": 368,
+  "updatedAt": "2026-12-19T08:26:29.842Z",
   "lastPull": {
-    "id": 580,
-    "name": "ducklett",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png",
+    "id": 943,
+    "name": "mabosstiff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
     "types": [
-      "water",
-      "flying"
+      "dark"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-19T02:21:22.580Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T08:26:29.842Z"
   },
   "pulls": [
+    {
+      "id": 943,
+      "name": "mabosstiff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T08:26:29.842Z"
+    },
     {
       "id": 580,
       "name": "ducklett",
@@ -119,18 +129,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-17T14:18:43.564Z"
-    },
-    {
-      "id": 658,
-      "name": "greninja",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/658.png",
-      "types": [
-        "water",
-        "dark"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T07:02:37.042Z"
     }
   ],
   "pokemon": {
@@ -4427,6 +4425,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-19T01:52:33.631Z",
       "lastPulledAt": "2026-10-19T01:52:33.631Z"
+    },
+    "943": {
+      "id": 943,
+      "name": "mabosstiff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T08:26:29.842Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T08:26:29.842Z",
+      "lastPulledAt": "2026-12-19T08:26:29.842Z"
     },
     "944": {
       "id": 944,

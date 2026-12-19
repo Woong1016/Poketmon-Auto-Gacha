@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 370,
-  "updatedAt": "2026-12-19T18:49:59.183Z",
+  "totalPulls": 371,
+  "updatedAt": "2026-12-19T21:49:15.344Z",
   "lastPull": {
-    "id": 43,
-    "name": "oddish",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+    "id": 760,
+    "name": "bewear",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
     "types": [
-      "grass",
-      "poison"
+      "normal",
+      "fighting"
     ],
-    "totalStats": 320,
-    "grade": "N",
-    "pulledAt": "2026-12-19T18:49:59.183Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T21:49:15.344Z"
   },
   "pulls": [
+    {
+      "id": 760,
+      "name": "bewear",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T21:49:15.344Z"
+    },
     {
       "id": 43,
       "name": "oddish",
@@ -119,18 +131,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-12-18T02:03:12.194Z"
-    },
-    {
-      "id": 43,
-      "name": "oddish",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
-      "types": [
-        "grass",
-        "poison"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-12-17T22:54:27.830Z"
     }
   ],
   "pokemon": {
@@ -3739,10 +3739,10 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-11-03T02:27:32.961Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-03T02:27:32.961Z",
-      "lastPulledAt": "2026-11-03T02:27:32.961Z"
+      "lastPulledAt": "2026-12-19T21:49:15.344Z"
     },
     "762": {
       "id": 762,

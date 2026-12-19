@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-12-19T14:31:47.728Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-12-19T18:49:59.183Z",
   "lastPull": {
-    "id": 168,
-    "name": "ariados",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
+    "id": 43,
+    "name": "oddish",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
     "types": [
-      "bug",
+      "grass",
       "poison"
     ],
-    "totalStats": 400,
-    "grade": "R",
-    "pulledAt": "2026-12-19T14:31:47.728Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-19T18:49:59.183Z"
   },
   "pulls": [
+    {
+      "id": 43,
+      "name": "oddish",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/43.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-19T18:49:59.183Z"
+    },
     {
       "id": 168,
       "name": "ariados",
@@ -119,17 +131,6 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-12-17T22:54:27.830Z"
-    },
-    {
-      "id": 857,
-      "name": "hattrem",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/857.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 370,
-      "grade": "N",
-      "pulledAt": "2026-12-17T19:10:35.743Z"
     }
   ],
   "pokemon": {
@@ -363,10 +364,10 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-09-26T21:35:14.219Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T21:35:14.219Z",
-      "lastPulledAt": "2026-12-17T22:54:27.830Z"
+      "lastPulledAt": "2026-12-19T18:49:59.183Z"
     },
     "46": {
       "id": 46,

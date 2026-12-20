@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-12-20T05:24:20.908Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-20T11:03:54.574Z",
   "lastPull": {
-    "id": 770,
-    "name": "palossand",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/770.png",
+    "id": 558,
+    "name": "crustle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png",
     "types": [
-      "ghost",
-      "ground"
+      "bug",
+      "rock"
     ],
-    "totalStats": 480,
+    "totalStats": 485,
     "grade": "R",
-    "pulledAt": "2026-12-20T05:24:20.908Z"
+    "pulledAt": "2026-12-20T11:03:54.574Z"
   },
   "pulls": [
+    {
+      "id": 558,
+      "name": "crustle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-20T11:03:54.574Z"
+    },
     {
       "id": 770,
       "name": "palossand",
@@ -118,18 +130,6 @@
       "totalStats": 275,
       "grade": "N",
       "pulledAt": "2026-12-18T19:46:10.012Z"
-    },
-    {
-      "id": 145,
-      "name": "zapdos",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/145.png",
-      "types": [
-        "electric",
-        "flying"
-      ],
-      "totalStats": 580,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T15:08:30.309Z"
     }
   ],
   "pokemon": {
@@ -2748,6 +2748,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-07T00:34:05.496Z",
       "lastPulledAt": "2026-11-07T00:34:05.496Z"
+    },
+    "558": {
+      "id": 558,
+      "name": "crustle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png",
+      "types": [
+        "bug",
+        "rock"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-20T11:03:54.574Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T11:03:54.574Z",
+      "lastPulledAt": "2026-12-20T11:03:54.574Z"
     },
     "560": {
       "id": 560,

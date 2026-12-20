@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-20T16:06:56.304Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-20T20:04:17.588Z",
   "lastPull": {
-    "id": 278,
-    "name": "wingull",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
+    "id": 21,
+    "name": "spearow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
     "types": [
-      "water",
+      "normal",
       "flying"
     ],
-    "totalStats": 270,
+    "totalStats": 262,
     "grade": "N",
-    "pulledAt": "2026-12-20T16:06:56.304Z"
+    "pulledAt": "2026-12-20T20:04:17.588Z"
   },
   "pulls": [
+    {
+      "id": 21,
+      "name": "spearow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 262,
+      "grade": "N",
+      "pulledAt": "2026-12-20T20:04:17.588Z"
+    },
     {
       "id": 278,
       "name": "wingull",
@@ -120,17 +132,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-19T02:21:22.580Z"
-    },
-    {
-      "id": 491,
-      "name": "darkrai",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/491.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-18T23:10:58.940Z"
     }
   ],
   "pokemon": {
@@ -275,6 +276,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-17T20:05:24.475Z",
       "lastPulledAt": "2026-11-17T20:05:24.475Z"
+    },
+    "21": {
+      "id": 21,
+      "name": "spearow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 262,
+      "grade": "N",
+      "pulledAt": "2026-12-20T20:04:17.588Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T20:04:17.588Z",
+      "lastPulledAt": "2026-12-20T20:04:17.588Z"
     },
     "22": {
       "id": 22,

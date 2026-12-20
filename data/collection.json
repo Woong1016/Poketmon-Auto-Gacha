@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 376,
-  "updatedAt": "2026-12-20T20:04:17.588Z",
+  "totalPulls": 377,
+  "updatedAt": "2026-12-20T23:29:45.526Z",
   "lastPull": {
-    "id": 21,
-    "name": "spearow",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/21.png",
+    "id": 554,
+    "name": "darumaka",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png",
     "types": [
-      "normal",
-      "flying"
+      "fire"
     ],
-    "totalStats": 262,
+    "totalStats": 315,
     "grade": "N",
-    "pulledAt": "2026-12-20T20:04:17.588Z"
+    "pulledAt": "2026-12-20T23:29:45.526Z"
   },
   "pulls": [
+    {
+      "id": 554,
+      "name": "darumaka",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-20T23:29:45.526Z"
+    },
     {
       "id": 21,
       "name": "spearow",
@@ -120,18 +130,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-19T08:26:29.842Z"
-    },
-    {
-      "id": 580,
-      "name": "ducklett",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-19T02:21:22.580Z"
     }
   ],
   "pokemon": {
@@ -2747,10 +2745,10 @@
       "totalStats": 315,
       "grade": "N",
       "pulledAt": "2026-11-22T11:54:28.138Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-22T11:54:28.138Z",
-      "lastPulledAt": "2026-11-22T11:54:28.138Z"
+      "lastPulledAt": "2026-12-20T23:29:45.526Z"
     },
     "555": {
       "id": 555,

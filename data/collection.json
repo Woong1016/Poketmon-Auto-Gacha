@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 371,
-  "updatedAt": "2026-12-19T21:49:15.344Z",
+  "totalPulls": 372,
+  "updatedAt": "2026-12-20T00:18:15.300Z",
   "lastPull": {
-    "id": 760,
-    "name": "bewear",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
+    "id": 37,
+    "name": "vulpix",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
     "types": [
-      "normal",
-      "fighting"
+      "fire"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T21:49:15.344Z"
+    "totalStats": 299,
+    "grade": "N",
+    "pulledAt": "2026-12-20T00:18:15.300Z"
   },
   "pulls": [
+    {
+      "id": 37,
+      "name": "vulpix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 299,
+      "grade": "N",
+      "pulledAt": "2026-12-20T00:18:15.300Z"
+    },
     {
       "id": 760,
       "name": "bewear",
@@ -119,18 +129,6 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-18T08:10:26.345Z"
-    },
-    {
-      "id": 81,
-      "name": "magnemite",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/81.png",
-      "types": [
-        "electric",
-        "steel"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-12-18T02:03:12.194Z"
     }
   ],
   "pokemon": {
@@ -336,6 +334,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-25T08:51:57.127Z",
       "lastPulledAt": "2026-11-25T08:51:57.127Z"
+    },
+    "37": {
+      "id": 37,
+      "name": "vulpix",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 299,
+      "grade": "N",
+      "pulledAt": "2026-12-20T00:18:15.300Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T00:18:15.300Z",
+      "lastPulledAt": "2026-12-20T00:18:15.300Z"
     },
     "40": {
       "id": 40,

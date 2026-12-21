@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 378,
-  "updatedAt": "2026-12-21T02:35:58.827Z",
+  "totalPulls": 379,
+  "updatedAt": "2026-12-21T09:41:13.831Z",
   "lastPull": {
-    "id": 813,
-    "name": "scorbunny",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
+    "id": 314,
+    "name": "illumise",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/314.png",
     "types": [
-      "fire"
+      "bug"
     ],
-    "totalStats": 310,
-    "grade": "N",
-    "pulledAt": "2026-12-21T02:35:58.827Z"
+    "totalStats": 430,
+    "grade": "R",
+    "pulledAt": "2026-12-21T09:41:13.831Z"
   },
   "pulls": [
+    {
+      "id": 314,
+      "name": "illumise",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/314.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 430,
+      "grade": "R",
+      "pulledAt": "2026-12-21T09:41:13.831Z"
+    },
     {
       "id": 813,
       "name": "scorbunny",
@@ -118,18 +129,6 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-12-19T18:49:59.183Z"
-    },
-    {
-      "id": 168,
-      "name": "ariados",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 400,
-      "grade": "R",
-      "pulledAt": "2026-12-19T14:31:47.728Z"
     }
   ],
   "pokemon": {
@@ -1743,6 +1742,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-11T14:03:41.410Z",
       "lastPulledAt": "2026-11-11T14:03:41.410Z"
+    },
+    "314": {
+      "id": 314,
+      "name": "illumise",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/314.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 430,
+      "grade": "R",
+      "pulledAt": "2026-12-21T09:41:13.831Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T09:41:13.831Z",
+      "lastPulledAt": "2026-12-21T09:41:13.831Z"
     },
     "321": {
       "id": 321,

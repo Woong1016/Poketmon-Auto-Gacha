@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 377,
-  "updatedAt": "2026-12-20T23:29:45.526Z",
+  "totalPulls": 378,
+  "updatedAt": "2026-12-21T02:35:58.827Z",
   "lastPull": {
-    "id": 554,
-    "name": "darumaka",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/554.png",
+    "id": 813,
+    "name": "scorbunny",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
     "types": [
       "fire"
     ],
-    "totalStats": 315,
+    "totalStats": 310,
     "grade": "N",
-    "pulledAt": "2026-12-20T23:29:45.526Z"
+    "pulledAt": "2026-12-21T02:35:58.827Z"
   },
   "pulls": [
+    {
+      "id": 813,
+      "name": "scorbunny",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-21T02:35:58.827Z"
+    },
     {
       "id": 554,
       "name": "darumaka",
@@ -119,17 +130,6 @@
       "totalStats": 400,
       "grade": "R",
       "pulledAt": "2026-12-19T14:31:47.728Z"
-    },
-    {
-      "id": 943,
-      "name": "mabosstiff",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T08:26:29.842Z"
     }
   ],
   "pokemon": {
@@ -4037,6 +4037,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-20T18:41:34.896Z",
       "lastPulledAt": "2026-11-02T20:15:45.419Z"
+    },
+    "813": {
+      "id": 813,
+      "name": "scorbunny",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-21T02:35:58.827Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T02:35:58.827Z",
+      "lastPulledAt": "2026-12-21T02:35:58.827Z"
     },
     "823": {
       "id": 823,

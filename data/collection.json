@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-22T01:52:10.066Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-22T08:42:42.435Z",
   "lastPull": {
-    "id": 829,
-    "name": "gossifleur",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
+    "id": 361,
+    "name": "snorunt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/361.png",
     "types": [
-      "grass"
+      "ice"
     ],
-    "totalStats": 250,
+    "totalStats": 300,
     "grade": "N",
-    "pulledAt": "2026-12-22T01:52:10.066Z"
+    "pulledAt": "2026-12-22T08:42:42.435Z"
   },
   "pulls": [
+    {
+      "id": 361,
+      "name": "snorunt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/361.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-22T08:42:42.435Z"
+    },
     {
       "id": 829,
       "name": "gossifleur",
@@ -116,17 +127,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-20T05:24:20.908Z"
-    },
-    {
-      "id": 37,
-      "name": "vulpix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/37.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 299,
-      "grade": "N",
-      "pulledAt": "2026-12-20T00:18:15.300Z"
     }
   ],
   "pokemon": {
@@ -1972,6 +1972,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T22:29:39.744Z",
       "lastPulledAt": "2026-11-20T22:47:27.154Z"
+    },
+    "361": {
+      "id": 361,
+      "name": "snorunt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/361.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-22T08:42:42.435Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T08:42:42.435Z",
+      "lastPulledAt": "2026-12-22T08:42:42.435Z"
     },
     "364": {
       "id": 364,

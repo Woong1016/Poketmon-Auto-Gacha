@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 383,
-  "updatedAt": "2026-12-22T16:14:48.580Z",
+  "totalPulls": 384,
+  "updatedAt": "2026-12-22T21:34:56.463Z",
   "lastPull": {
-    "id": 839,
-    "name": "coalossal",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/839.png",
+    "id": 492,
+    "name": "shaymin-land",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png",
     "types": [
-      "rock",
-      "fire"
+      "grass"
     ],
-    "totalStats": 510,
-    "grade": "SR",
-    "pulledAt": "2026-12-22T16:14:48.580Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-22T21:34:56.463Z"
   },
   "pulls": [
+    {
+      "id": 492,
+      "name": "shaymin-land",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-22T21:34:56.463Z"
+    },
     {
       "id": 839,
       "name": "coalossal",
@@ -116,18 +126,6 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-12-20T16:06:56.304Z"
-    },
-    {
-      "id": 558,
-      "name": "crustle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/558.png",
-      "types": [
-        "bug",
-        "rock"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-20T11:03:54.574Z"
     }
   ],
   "pokemon": {
@@ -2576,6 +2574,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T23:47:01.477Z",
       "lastPulledAt": "2026-12-18T23:10:58.940Z"
+    },
+    "492": {
+      "id": 492,
+      "name": "shaymin-land",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-22T21:34:56.463Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T21:34:56.463Z",
+      "lastPulledAt": "2026-12-22T21:34:56.463Z"
     },
     "497": {
       "id": 497,

@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-21T19:32:47.104Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-22T01:52:10.066Z",
   "lastPull": {
-    "id": 446,
-    "name": "munchlax",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
+    "id": 829,
+    "name": "gossifleur",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
     "types": [
-      "normal"
+      "grass"
     ],
-    "totalStats": 390,
+    "totalStats": 250,
     "grade": "N",
-    "pulledAt": "2026-12-21T19:32:47.104Z"
+    "pulledAt": "2026-12-22T01:52:10.066Z"
   },
   "pulls": [
+    {
+      "id": 829,
+      "name": "gossifleur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-22T01:52:10.066Z"
+    },
     {
       "id": 446,
       "name": "munchlax",
@@ -116,18 +127,6 @@
       "totalStats": 299,
       "grade": "N",
       "pulledAt": "2026-12-20T00:18:15.300Z"
-    },
-    {
-      "id": 760,
-      "name": "bewear",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png",
-      "types": [
-        "normal",
-        "fighting"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T21:49:15.344Z"
     }
   ],
   "pokemon": {
@@ -4096,6 +4095,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-25T19:20:58.704Z",
       "lastPulledAt": "2026-10-25T19:20:58.704Z"
+    },
+    "829": {
+      "id": 829,
+      "name": "gossifleur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-22T01:52:10.066Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T01:52:10.066Z",
+      "lastPulledAt": "2026-12-22T01:52:10.066Z"
     },
     "832": {
       "id": 832,

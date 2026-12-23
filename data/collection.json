@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-23T15:41:01.484Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-23T20:56:11.176Z",
   "lastPull": {
-    "id": 503,
-    "name": "samurott",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/503.png",
+    "id": 1019,
+    "name": "hydrapple",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
     "types": [
-      "water"
+      "grass",
+      "dragon"
     ],
-    "totalStats": 528,
+    "totalStats": 540,
     "grade": "SR",
-    "pulledAt": "2026-12-23T15:41:01.484Z"
+    "pulledAt": "2026-12-23T20:56:11.176Z"
   },
   "pulls": [
+    {
+      "id": 1019,
+      "name": "hydrapple",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T20:56:11.176Z"
+    },
     {
       "id": 503,
       "name": "samurott",
@@ -114,17 +127,6 @@
       "totalStats": 430,
       "grade": "R",
       "pulledAt": "2026-12-21T09:41:13.831Z"
-    },
-    {
-      "id": 813,
-      "name": "scorbunny",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/813.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-21T02:35:58.827Z"
     }
   ],
   "pokemon": {
@@ -5033,6 +5035,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-29T17:38:57.207Z",
       "lastPulledAt": "2026-11-29T17:38:57.207Z"
+    },
+    "1019": {
+      "id": 1019,
+      "name": "hydrapple",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T20:56:11.176Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T20:56:11.176Z",
+      "lastPulledAt": "2026-12-23T20:56:11.176Z"
     },
     "1021": {
       "id": 1021,

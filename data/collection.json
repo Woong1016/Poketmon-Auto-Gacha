@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 384,
-  "updatedAt": "2026-12-22T21:34:56.463Z",
+  "totalPulls": 385,
+  "updatedAt": "2026-12-23T01:45:07.177Z",
   "lastPull": {
-    "id": 492,
-    "name": "shaymin-land",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/492.png",
+    "id": 700,
+    "name": "sylveon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
     "types": [
-      "grass"
+      "fairy"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-22T21:34:56.463Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-23T01:45:07.177Z"
   },
   "pulls": [
+    {
+      "id": 700,
+      "name": "sylveon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T01:45:07.177Z"
+    },
     {
       "id": 492,
       "name": "shaymin-land",
@@ -114,18 +125,6 @@
       "totalStats": 262,
       "grade": "N",
       "pulledAt": "2026-12-20T20:04:17.588Z"
-    },
-    {
-      "id": 278,
-      "name": "wingull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/278.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 270,
-      "grade": "N",
-      "pulledAt": "2026-12-20T16:06:56.304Z"
     }
   ],
   "pokemon": {
@@ -3546,10 +3545,10 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-11-08T01:26:27.413Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T01:26:27.413Z",
-      "lastPulledAt": "2026-11-08T01:26:27.413Z"
+      "lastPulledAt": "2026-12-23T01:45:07.177Z"
     },
     "701": {
       "id": 701,

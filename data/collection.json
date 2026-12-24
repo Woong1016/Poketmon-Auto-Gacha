@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 390,
-  "updatedAt": "2026-12-24T07:37:53.015Z",
+  "totalPulls": 391,
+  "updatedAt": "2026-12-24T15:07:29.847Z",
   "lastPull": {
-    "id": 238,
-    "name": "smoochum",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png",
+    "id": 907,
+    "name": "floragato",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
     "types": [
-      "ice",
-      "psychic"
+      "grass"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-24T07:37:53.015Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-24T15:07:29.847Z"
   },
   "pulls": [
+    {
+      "id": 907,
+      "name": "floragato",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-24T15:07:29.847Z"
+    },
     {
       "id": 238,
       "name": "smoochum",
@@ -118,17 +128,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-22T08:42:42.435Z"
-    },
-    {
-      "id": 829,
-      "name": "gossifleur",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/829.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 250,
-      "grade": "N",
-      "pulledAt": "2026-12-22T01:52:10.066Z"
     }
   ],
   "pokemon": {
@@ -4516,6 +4515,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T14:27:01.726Z",
       "lastPulledAt": "2026-10-29T02:56:38.827Z"
+    },
+    "907": {
+      "id": 907,
+      "name": "floragato",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-24T15:07:29.847Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T15:07:29.847Z",
+      "lastPulledAt": "2026-12-24T15:07:29.847Z"
     },
     "911": {
       "id": 911,

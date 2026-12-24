@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 389,
-  "updatedAt": "2026-12-24T01:19:49.397Z",
+  "totalPulls": 390,
+  "updatedAt": "2026-12-24T07:37:53.015Z",
   "lastPull": {
-    "id": 344,
-    "name": "claydol",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png",
+    "id": 238,
+    "name": "smoochum",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png",
     "types": [
-      "ground",
+      "ice",
       "psychic"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T01:19:49.397Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-24T07:37:53.015Z"
   },
   "pulls": [
+    {
+      "id": 238,
+      "name": "smoochum",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png",
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-24T07:37:53.015Z"
+    },
     {
       "id": 344,
       "name": "claydol",
@@ -117,17 +129,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-12-22T01:52:10.066Z"
-    },
-    {
-      "id": 446,
-      "name": "munchlax",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/446.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 390,
-      "grade": "N",
-      "pulledAt": "2026-12-21T19:32:47.104Z"
     }
   ],
   "pokemon": {
@@ -1384,6 +1385,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T17:54:51.072Z",
       "lastPulledAt": "2026-10-08T17:54:51.072Z"
+    },
+    "238": {
+      "id": 238,
+      "name": "smoochum",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png",
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-24T07:37:53.015Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T07:37:53.015Z",
+      "lastPulledAt": "2026-12-24T07:37:53.015Z"
     },
     "239": {
       "id": 239,

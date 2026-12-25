@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 394,
-  "updatedAt": "2026-12-25T07:34:11.545Z",
+  "totalPulls": 395,
+  "updatedAt": "2026-12-25T15:12:02.560Z",
   "lastPull": {
-    "id": 603,
-    "name": "eelektrik",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png",
+    "id": 155,
+    "name": "cyndaquil",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
     "types": [
-      "electric"
+      "fire"
     ],
-    "totalStats": 405,
-    "grade": "R",
-    "pulledAt": "2026-12-25T07:34:11.545Z"
+    "totalStats": 309,
+    "grade": "N",
+    "pulledAt": "2026-12-25T15:12:02.560Z"
   },
   "pulls": [
+    {
+      "id": 155,
+      "name": "cyndaquil",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/155.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-12-25T15:12:02.560Z"
+    },
     {
       "id": 603,
       "name": "eelektrik",
@@ -118,17 +129,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-23T07:56:08.896Z"
-    },
-    {
-      "id": 700,
-      "name": "sylveon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/700.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-23T01:45:07.177Z"
     }
   ],
   "pokemon": {
@@ -962,10 +962,10 @@
       "totalStats": 309,
       "grade": "N",
       "pulledAt": "2026-09-24T04:31:33.600Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T04:31:33.600Z",
-      "lastPulledAt": "2026-11-02T09:58:16.364Z"
+      "lastPulledAt": "2026-12-25T15:12:02.560Z"
     },
     "157": {
       "id": 157,

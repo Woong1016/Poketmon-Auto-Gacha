@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 392,
-  "updatedAt": "2026-12-24T20:39:09.260Z",
+  "totalPulls": 393,
+  "updatedAt": "2026-12-25T00:50:48.817Z",
   "lastPull": {
-    "id": 779,
-    "name": "bruxish",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png",
+    "id": 845,
+    "name": "cramorant",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
     "types": [
-      "water",
-      "psychic"
+      "flying",
+      "water"
     ],
     "totalStats": 475,
     "grade": "R",
-    "pulledAt": "2026-12-24T20:39:09.260Z"
+    "pulledAt": "2026-12-25T00:50:48.817Z"
   },
   "pulls": [
+    {
+      "id": 845,
+      "name": "cramorant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
+      "types": [
+        "flying",
+        "water"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-25T00:50:48.817Z"
+    },
     {
       "id": 779,
       "name": "bruxish",
@@ -118,18 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-22T21:34:56.463Z"
-    },
-    {
-      "id": 839,
-      "name": "coalossal",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/839.png",
-      "types": [
-        "rock",
-        "fire"
-      ],
-      "totalStats": 510,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T16:14:48.580Z"
     }
   ],
   "pokemon": {
@@ -4268,6 +4268,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-22T16:14:48.580Z",
       "lastPulledAt": "2026-12-22T16:14:48.580Z"
+    },
+    "845": {
+      "id": 845,
+      "name": "cramorant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
+      "types": [
+        "flying",
+        "water"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-25T00:50:48.817Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T00:50:48.817Z",
+      "lastPulledAt": "2026-12-25T00:50:48.817Z"
     },
     "850": {
       "id": 850,

@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 399,
-  "updatedAt": "2026-12-26T13:51:58.019Z",
+  "totalPulls": 400,
+  "updatedAt": "2026-12-26T18:44:20.742Z",
   "lastPull": {
-    "id": 141,
-    "name": "kabutops",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+    "id": 702,
+    "name": "dedenne",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png",
     "types": [
-      "rock",
-      "water"
+      "electric",
+      "fairy"
     ],
-    "totalStats": 495,
+    "totalStats": 431,
     "grade": "R",
-    "pulledAt": "2026-12-26T13:51:58.019Z"
+    "pulledAt": "2026-12-26T18:44:20.742Z"
   },
   "pulls": [
+    {
+      "id": 702,
+      "name": "dedenne",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png",
+      "types": [
+        "electric",
+        "fairy"
+      ],
+      "totalStats": 431,
+      "grade": "R",
+      "pulledAt": "2026-12-26T18:44:20.742Z"
+    },
     {
       "id": 141,
       "name": "kabutops",
@@ -118,18 +130,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-24T15:07:29.847Z"
-    },
-    {
-      "id": 238,
-      "name": "smoochum",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/238.png",
-      "types": [
-        "ice",
-        "psychic"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-24T07:37:53.015Z"
     }
   ],
   "pokemon": {
@@ -3647,6 +3647,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T22:59:40.864Z",
       "lastPulledAt": "2026-10-17T22:59:40.864Z"
+    },
+    "702": {
+      "id": 702,
+      "name": "dedenne",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png",
+      "types": [
+        "electric",
+        "fairy"
+      ],
+      "totalStats": 431,
+      "grade": "R",
+      "pulledAt": "2026-12-26T18:44:20.742Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T18:44:20.742Z",
+      "lastPulledAt": "2026-12-26T18:44:20.742Z"
     },
     "704": {
       "id": 704,

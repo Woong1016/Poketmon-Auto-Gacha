@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 398,
-  "updatedAt": "2026-12-26T06:48:11.231Z",
+  "totalPulls": 399,
+  "updatedAt": "2026-12-26T13:51:58.019Z",
   "lastPull": {
-    "id": 562,
-    "name": "yamask",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+    "id": 141,
+    "name": "kabutops",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
     "types": [
-      "ghost"
+      "rock",
+      "water"
     ],
-    "totalStats": 303,
-    "grade": "N",
-    "pulledAt": "2026-12-26T06:48:11.231Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-26T13:51:58.019Z"
   },
   "pulls": [
+    {
+      "id": 141,
+      "name": "kabutops",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-26T13:51:58.019Z"
+    },
     {
       "id": 562,
       "name": "yamask",
@@ -117,18 +130,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-24T07:37:53.015Z"
-    },
-    {
-      "id": 344,
-      "name": "claydol",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png",
-      "types": [
-        "ground",
-        "psychic"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T01:19:49.397Z"
     }
   ],
   "pokemon": {
@@ -854,10 +855,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-09-23T13:02:10.628Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T13:02:10.628Z",
-      "lastPulledAt": "2026-09-23T13:02:10.628Z"
+      "lastPulledAt": "2026-12-26T13:51:58.019Z"
     },
     "144": {
       "id": 144,

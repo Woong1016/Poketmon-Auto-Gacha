@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-26T18:44:20.742Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-26T22:29:39.250Z",
   "lastPull": {
-    "id": 702,
-    "name": "dedenne",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png",
+    "id": 767,
+    "name": "wimpod",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
     "types": [
-      "electric",
-      "fairy"
+      "bug",
+      "water"
     ],
-    "totalStats": 431,
-    "grade": "R",
-    "pulledAt": "2026-12-26T18:44:20.742Z"
+    "totalStats": 230,
+    "grade": "N",
+    "pulledAt": "2026-12-26T22:29:39.250Z"
   },
   "pulls": [
+    {
+      "id": 767,
+      "name": "wimpod",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
+      "types": [
+        "bug",
+        "water"
+      ],
+      "totalStats": 230,
+      "grade": "N",
+      "pulledAt": "2026-12-26T22:29:39.250Z"
+    },
     {
       "id": 702,
       "name": "dedenne",
@@ -119,17 +131,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-12-24T20:39:09.260Z"
-    },
-    {
-      "id": 907,
-      "name": "floragato",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-24T15:07:29.847Z"
     }
   ],
   "pokemon": {
@@ -3988,6 +3989,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-14T05:34:40.929Z",
       "lastPulledAt": "2026-12-14T05:34:40.929Z"
+    },
+    "767": {
+      "id": 767,
+      "name": "wimpod",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
+      "types": [
+        "bug",
+        "water"
+      ],
+      "totalStats": 230,
+      "grade": "N",
+      "pulledAt": "2026-12-26T22:29:39.250Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T22:29:39.250Z",
+      "lastPulledAt": "2026-12-26T22:29:39.250Z"
     },
     "768": {
       "id": 768,

@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-26T00:40:35.025Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-26T06:48:11.231Z",
   "lastPull": {
-    "id": 723,
-    "name": "dartrix",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
+    "id": 562,
+    "name": "yamask",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
     "types": [
-      "grass",
-      "flying"
+      "ghost"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-26T00:40:35.025Z"
+    "totalStats": 303,
+    "grade": "N",
+    "pulledAt": "2026-12-26T06:48:11.231Z"
   },
   "pulls": [
+    {
+      "id": 562,
+      "name": "yamask",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 303,
+      "grade": "N",
+      "pulledAt": "2026-12-26T06:48:11.231Z"
+    },
     {
       "id": 723,
       "name": "dartrix",
@@ -119,18 +129,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-24T01:19:49.397Z"
-    },
-    {
-      "id": 1019,
-      "name": "hydrapple",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
-      "types": [
-        "grass",
-        "dragon"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-12-23T20:56:11.176Z"
     }
   ],
   "pokemon": {
@@ -2904,6 +2902,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T06:55:26.595Z",
       "lastPulledAt": "2026-10-02T06:55:26.595Z"
+    },
+    "562": {
+      "id": 562,
+      "name": "yamask",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 303,
+      "grade": "N",
+      "pulledAt": "2026-12-26T06:48:11.231Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T06:48:11.231Z",
+      "lastPulledAt": "2026-12-26T06:48:11.231Z"
     },
     "563": {
       "id": 563,

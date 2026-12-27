@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-27T01:52:28.831Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-27T08:36:44.481Z",
   "lastPull": {
-    "id": 486,
-    "name": "regigigas",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png",
+    "id": 697,
+    "name": "tyrantrum",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
     "types": [
-      "normal"
+      "rock",
+      "dragon"
     ],
-    "totalStats": 670,
-    "grade": "SSR",
-    "pulledAt": "2026-12-27T01:52:28.831Z"
+    "totalStats": 521,
+    "grade": "SR",
+    "pulledAt": "2026-12-27T08:36:44.481Z"
   },
   "pulls": [
+    {
+      "id": 697,
+      "name": "tyrantrum",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
+      "types": [
+        "rock",
+        "dragon"
+      ],
+      "totalStats": 521,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T08:36:44.481Z"
+    },
     {
       "id": 486,
       "name": "regigigas",
@@ -117,18 +130,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-25T07:34:11.545Z"
-    },
-    {
-      "id": 845,
-      "name": "cramorant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/845.png",
-      "types": [
-        "flying",
-        "water"
-      ],
-      "totalStats": 475,
-      "grade": "R",
-      "pulledAt": "2026-12-25T00:50:48.817Z"
     }
   ],
   "pokemon": {
@@ -3614,6 +3615,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-10T08:32:15.425Z",
       "lastPulledAt": "2026-12-10T08:32:15.425Z"
+    },
+    "697": {
+      "id": 697,
+      "name": "tyrantrum",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
+      "types": [
+        "rock",
+        "dragon"
+      ],
+      "totalStats": 521,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T08:36:44.481Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T08:36:44.481Z",
+      "lastPulledAt": "2026-12-27T08:36:44.481Z"
     },
     "699": {
       "id": 699,

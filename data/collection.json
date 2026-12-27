@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 405,
-  "updatedAt": "2026-12-27T20:07:33.878Z",
+  "totalPulls": 406,
+  "updatedAt": "2026-12-27T23:54:32.039Z",
   "lastPull": {
-    "id": 122,
-    "name": "mr-mime",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
+    "id": 767,
+    "name": "wimpod",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
     "types": [
-      "psychic",
-      "fairy"
+      "bug",
+      "water"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-27T20:07:33.878Z"
+    "totalStats": 230,
+    "grade": "N",
+    "pulledAt": "2026-12-27T23:54:32.039Z"
   },
   "pulls": [
+    {
+      "id": 767,
+      "name": "wimpod",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
+      "types": [
+        "bug",
+        "water"
+      ],
+      "totalStats": 230,
+      "grade": "N",
+      "pulledAt": "2026-12-27T23:54:32.039Z"
+    },
     {
       "id": 122,
       "name": "mr-mime",
@@ -119,18 +131,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-26T00:40:35.025Z"
-    },
-    {
-      "id": 332,
-      "name": "cacturne",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/332.png",
-      "types": [
-        "grass",
-        "dark"
-      ],
-      "totalStats": 475,
-      "grade": "R",
-      "pulledAt": "2026-12-25T20:41:07.551Z"
     }
   ],
   "pokemon": {
@@ -4063,10 +4063,10 @@
       "totalStats": 230,
       "grade": "N",
       "pulledAt": "2026-12-26T22:29:39.250Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-26T22:29:39.250Z",
-      "lastPulledAt": "2026-12-26T22:29:39.250Z"
+      "lastPulledAt": "2026-12-27T23:54:32.039Z"
     },
     "768": {
       "id": 768,

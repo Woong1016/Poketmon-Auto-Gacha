@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 401,
-  "updatedAt": "2026-12-26T22:29:39.250Z",
+  "totalPulls": 402,
+  "updatedAt": "2026-12-27T01:52:28.831Z",
   "lastPull": {
-    "id": 767,
-    "name": "wimpod",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
+    "id": 486,
+    "name": "regigigas",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png",
     "types": [
-      "bug",
-      "water"
+      "normal"
     ],
-    "totalStats": 230,
-    "grade": "N",
-    "pulledAt": "2026-12-26T22:29:39.250Z"
+    "totalStats": 670,
+    "grade": "SSR",
+    "pulledAt": "2026-12-27T01:52:28.831Z"
   },
   "pulls": [
+    {
+      "id": 486,
+      "name": "regigigas",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-27T01:52:28.831Z"
+    },
     {
       "id": 767,
       "name": "wimpod",
@@ -119,18 +129,6 @@
       "totalStats": 475,
       "grade": "R",
       "pulledAt": "2026-12-25T00:50:48.817Z"
-    },
-    {
-      "id": 779,
-      "name": "bruxish",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/779.png",
-      "types": [
-        "water",
-        "psychic"
-      ],
-      "totalStats": 475,
-      "grade": "R",
-      "pulledAt": "2026-12-24T20:39:09.260Z"
     }
   ],
   "pokemon": {
@@ -2580,6 +2578,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T23:54:59.081Z",
       "lastPulledAt": "2026-09-23T23:54:59.081Z"
+    },
+    "486": {
+      "id": 486,
+      "name": "regigigas",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-27T01:52:28.831Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T01:52:28.831Z",
+      "lastPulledAt": "2026-12-27T01:52:28.831Z"
     },
     "487": {
       "id": 487,

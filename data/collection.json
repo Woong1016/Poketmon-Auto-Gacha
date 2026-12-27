@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 403,
-  "updatedAt": "2026-12-27T08:36:44.481Z",
+  "totalPulls": 404,
+  "updatedAt": "2026-12-27T15:39:51.181Z",
   "lastPull": {
-    "id": 697,
-    "name": "tyrantrum",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
+    "id": 509,
+    "name": "purrloin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
     "types": [
-      "rock",
-      "dragon"
+      "dark"
     ],
-    "totalStats": 521,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T08:36:44.481Z"
+    "totalStats": 281,
+    "grade": "N",
+    "pulledAt": "2026-12-27T15:39:51.181Z"
   },
   "pulls": [
+    {
+      "id": 509,
+      "name": "purrloin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 281,
+      "grade": "N",
+      "pulledAt": "2026-12-27T15:39:51.181Z"
+    },
     {
       "id": 697,
       "name": "tyrantrum",
@@ -119,17 +129,6 @@
       "totalStats": 309,
       "grade": "N",
       "pulledAt": "2026-12-25T15:12:02.560Z"
-    },
-    {
-      "id": 603,
-      "name": "eelektrik",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/603.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-25T07:34:11.545Z"
     }
   ],
   "pokemon": {
@@ -2701,6 +2700,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-13T14:57:59.152Z",
       "lastPulledAt": "2026-12-18T19:46:10.012Z"
+    },
+    "509": {
+      "id": 509,
+      "name": "purrloin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/509.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 281,
+      "grade": "N",
+      "pulledAt": "2026-12-27T15:39:51.181Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T15:39:51.181Z",
+      "lastPulledAt": "2026-12-27T15:39:51.181Z"
     },
     "511": {
       "id": 511,

@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-29T00:40:41.248Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-29T07:45:19.400Z",
   "lastPull": {
-    "id": 894,
-    "name": "regieleki",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png",
+    "id": 423,
+    "name": "gastrodon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
     "types": [
-      "electric"
+      "water",
+      "ground"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-29T00:40:41.248Z"
+    "totalStats": 475,
+    "grade": "R",
+    "pulledAt": "2026-12-29T07:45:19.400Z"
   },
   "pulls": [
+    {
+      "id": 423,
+      "name": "gastrodon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-29T07:45:19.400Z"
+    },
     {
       "id": 894,
       "name": "regieleki",
@@ -116,18 +129,6 @@
       "totalStats": 230,
       "grade": "N",
       "pulledAt": "2026-12-26T22:29:39.250Z"
-    },
-    {
-      "id": 702,
-      "name": "dedenne",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/702.png",
-      "types": [
-        "electric",
-        "fairy"
-      ],
-      "totalStats": 431,
-      "grade": "R",
-      "pulledAt": "2026-12-26T18:44:20.742Z"
     }
   ],
   "pokemon": {
@@ -2296,6 +2297,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T15:04:52.785Z",
       "lastPulledAt": "2026-09-26T15:04:52.785Z"
+    },
+    "423": {
+      "id": 423,
+      "name": "gastrodon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "totalStats": 475,
+      "grade": "R",
+      "pulledAt": "2026-12-29T07:45:19.400Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T07:45:19.400Z",
+      "lastPulledAt": "2026-12-29T07:45:19.400Z"
     },
     "426": {
       "id": 426,

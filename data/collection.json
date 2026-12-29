@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 411,
-  "updatedAt": "2026-12-29T16:00:16.713Z",
+  "totalPulls": 412,
+  "updatedAt": "2026-12-29T22:12:17.123Z",
   "lastPull": {
-    "id": 399,
-    "name": "bidoof",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png",
+    "id": 969,
+    "name": "glimmet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
     "types": [
-      "normal"
+      "rock",
+      "poison"
     ],
-    "totalStats": 250,
+    "totalStats": 350,
     "grade": "N",
-    "pulledAt": "2026-12-29T16:00:16.713Z"
+    "pulledAt": "2026-12-29T22:12:17.123Z"
   },
   "pulls": [
+    {
+      "id": 969,
+      "name": "glimmet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
+      "types": [
+        "rock",
+        "poison"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2026-12-29T22:12:17.123Z"
+    },
     {
       "id": 399,
       "name": "bidoof",
@@ -116,17 +129,6 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-12-27T08:36:44.481Z"
-    },
-    {
-      "id": 486,
-      "name": "regigigas",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/486.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 670,
-      "grade": "SSR",
-      "pulledAt": "2026-12-27T01:52:28.831Z"
     }
   ],
   "pokemon": {
@@ -4996,6 +4998,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T13:37:20.083Z",
       "lastPulledAt": "2026-10-07T13:37:20.083Z"
+    },
+    "969": {
+      "id": 969,
+      "name": "glimmet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
+      "types": [
+        "rock",
+        "poison"
+      ],
+      "totalStats": 350,
+      "grade": "N",
+      "pulledAt": "2026-12-29T22:12:17.123Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T22:12:17.123Z",
+      "lastPulledAt": "2026-12-29T22:12:17.123Z"
     },
     "975": {
       "id": 975,

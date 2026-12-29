@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 408,
-  "updatedAt": "2026-12-28T16:16:10.015Z",
+  "totalPulls": 409,
+  "updatedAt": "2026-12-29T00:40:41.248Z",
   "lastPull": {
-    "id": 216,
-    "name": "teddiursa",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png",
+    "id": 894,
+    "name": "regieleki",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png",
     "types": [
-      "normal"
+      "electric"
     ],
-    "totalStats": 330,
-    "grade": "N",
-    "pulledAt": "2026-12-28T16:16:10.015Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-29T00:40:41.248Z"
   },
   "pulls": [
+    {
+      "id": 894,
+      "name": "regieleki",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-29T00:40:41.248Z"
+    },
     {
       "id": 216,
       "name": "teddiursa",
@@ -117,18 +128,6 @@
       "totalStats": 431,
       "grade": "R",
       "pulledAt": "2026-12-26T18:44:20.742Z"
-    },
-    {
-      "id": 141,
-      "name": "kabutops",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
-      "types": [
-        "rock",
-        "water"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-26T13:51:58.019Z"
     }
   ],
   "pokemon": {
@@ -4624,6 +4623,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-04T02:42:08.922Z",
       "lastPulledAt": "2026-11-04T02:42:08.922Z"
+    },
+    "894": {
+      "id": 894,
+      "name": "regieleki",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/894.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-29T00:40:41.248Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T00:40:41.248Z",
+      "lastPulledAt": "2026-12-29T00:40:41.248Z"
     },
     "896": {
       "id": 896,

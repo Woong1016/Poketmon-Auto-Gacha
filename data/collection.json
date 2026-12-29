@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 410,
-  "updatedAt": "2026-12-29T07:45:19.400Z",
+  "totalPulls": 411,
+  "updatedAt": "2026-12-29T16:00:16.713Z",
   "lastPull": {
-    "id": 423,
-    "name": "gastrodon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/423.png",
+    "id": 399,
+    "name": "bidoof",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png",
     "types": [
-      "water",
-      "ground"
+      "normal"
     ],
-    "totalStats": 475,
-    "grade": "R",
-    "pulledAt": "2026-12-29T07:45:19.400Z"
+    "totalStats": 250,
+    "grade": "N",
+    "pulledAt": "2026-12-29T16:00:16.713Z"
   },
   "pulls": [
+    {
+      "id": 399,
+      "name": "bidoof",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-29T16:00:16.713Z"
+    },
     {
       "id": 423,
       "name": "gastrodon",
@@ -117,18 +127,6 @@
       "totalStats": 670,
       "grade": "SSR",
       "pulledAt": "2026-12-27T01:52:28.831Z"
-    },
-    {
-      "id": 767,
-      "name": "wimpod",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/767.png",
-      "types": [
-        "bug",
-        "water"
-      ],
-      "totalStats": 230,
-      "grade": "N",
-      "pulledAt": "2026-12-26T22:29:39.250Z"
     }
   ],
   "pokemon": {
@@ -2174,6 +2172,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T08:05:28.316Z",
       "lastPulledAt": "2026-11-23T08:05:28.316Z"
+    },
+    "399": {
+      "id": 399,
+      "name": "bidoof",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-29T16:00:16.713Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T16:00:16.713Z",
+      "lastPulledAt": "2026-12-29T16:00:16.713Z"
     },
     "400": {
       "id": 400,

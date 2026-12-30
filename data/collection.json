@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 414,
-  "updatedAt": "2026-12-30T10:05:07.141Z",
+  "totalPulls": 415,
+  "updatedAt": "2026-12-30T17:39:38.283Z",
   "lastPull": {
-    "id": 195,
-    "name": "quagsire",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/195.png",
+    "id": 974,
+    "name": "cetoddle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png",
     "types": [
-      "water",
-      "ground"
+      "ice"
     ],
-    "totalStats": 430,
-    "grade": "R",
-    "pulledAt": "2026-12-30T10:05:07.141Z"
+    "totalStats": 334,
+    "grade": "N",
+    "pulledAt": "2026-12-30T17:39:38.283Z"
   },
   "pulls": [
+    {
+      "id": 974,
+      "name": "cetoddle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 334,
+      "grade": "N",
+      "pulledAt": "2026-12-30T17:39:38.283Z"
+    },
     {
       "id": 195,
       "name": "quagsire",
@@ -117,18 +127,6 @@
       "totalStats": 230,
       "grade": "N",
       "pulledAt": "2026-12-27T23:54:32.039Z"
-    },
-    {
-      "id": 122,
-      "name": "mr-mime",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
-      "types": [
-        "psychic",
-        "fairy"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-27T20:07:33.878Z"
     }
   ],
   "pokemon": {
@@ -5045,6 +5043,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-29T22:12:17.123Z",
       "lastPulledAt": "2026-12-29T22:12:17.123Z"
+    },
+    "974": {
+      "id": 974,
+      "name": "cetoddle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png",
+      "types": [
+        "ice"
+      ],
+      "totalStats": 334,
+      "grade": "N",
+      "pulledAt": "2026-12-30T17:39:38.283Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T17:39:38.283Z",
+      "lastPulledAt": "2026-12-30T17:39:38.283Z"
     },
     "975": {
       "id": 975,

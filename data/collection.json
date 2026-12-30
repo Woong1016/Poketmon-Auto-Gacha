@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 412,
-  "updatedAt": "2026-12-29T22:12:17.123Z",
+  "totalPulls": 413,
+  "updatedAt": "2026-12-30T02:48:37.439Z",
   "lastPull": {
-    "id": 969,
-    "name": "glimmet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
+    "id": 7,
+    "name": "squirtle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
     "types": [
-      "rock",
-      "poison"
+      "water"
     ],
-    "totalStats": 350,
+    "totalStats": 314,
     "grade": "N",
-    "pulledAt": "2026-12-29T22:12:17.123Z"
+    "pulledAt": "2026-12-30T02:48:37.439Z"
   },
   "pulls": [
+    {
+      "id": 7,
+      "name": "squirtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-30T02:48:37.439Z"
+    },
     {
       "id": 969,
       "name": "glimmet",
@@ -117,18 +127,6 @@
       "totalStats": 281,
       "grade": "N",
       "pulledAt": "2026-12-27T15:39:51.181Z"
-    },
-    {
-      "id": 697,
-      "name": "tyrantrum",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
-      "types": [
-        "rock",
-        "dragon"
-      ],
-      "totalStats": 521,
-      "grade": "SR",
-      "pulledAt": "2026-12-27T08:36:44.481Z"
     }
   ],
   "pokemon": {
@@ -163,6 +161,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T14:48:42.401Z",
       "lastPulledAt": "2026-09-20T14:48:42.401Z"
+    },
+    "7": {
+      "id": 7,
+      "name": "squirtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-30T02:48:37.439Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T02:48:37.439Z",
+      "lastPulledAt": "2026-12-30T02:48:37.439Z"
     },
     "12": {
       "id": 12,

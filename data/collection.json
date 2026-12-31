@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-30T22:58:22.772Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-31T03:38:01.137Z",
   "lastPull": {
-    "id": 967,
-    "name": "cyclizar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/967.png",
+    "id": 943,
+    "name": "mabosstiff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
     "types": [
-      "dragon",
-      "normal"
+      "dark"
     ],
-    "totalStats": 501,
+    "totalStats": 505,
     "grade": "SR",
-    "pulledAt": "2026-12-30T22:58:22.772Z"
+    "pulledAt": "2026-12-31T03:38:01.137Z"
   },
   "pulls": [
+    {
+      "id": 943,
+      "name": "mabosstiff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T03:38:01.137Z"
+    },
     {
       "id": 967,
       "name": "cyclizar",
@@ -117,17 +127,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-28T16:16:10.015Z"
-    },
-    {
-      "id": 159,
-      "name": "croconaw",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/159.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-28T05:56:11.343Z"
     }
   ],
   "pokemon": {
@@ -4930,10 +4929,10 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-19T08:26:29.842Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-19T08:26:29.842Z",
-      "lastPulledAt": "2026-12-19T08:26:29.842Z"
+      "lastPulledAt": "2026-12-31T03:38:01.137Z"
     },
     "944": {
       "id": 944,

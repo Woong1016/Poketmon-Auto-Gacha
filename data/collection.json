@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2027-01-01T16:04:15.764Z",
+  "totalPulls": 423,
+  "updatedAt": "2027-01-01T22:14:22.041Z",
   "lastPull": {
-    "id": 10,
-    "name": "caterpie",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+    "id": 592,
+    "name": "frillish-male",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
     "types": [
-      "bug"
+      "water",
+      "ghost"
     ],
-    "totalStats": 195,
+    "totalStats": 335,
     "grade": "N",
-    "pulledAt": "2027-01-01T16:04:15.764Z"
+    "pulledAt": "2027-01-01T22:14:22.041Z"
   },
   "pulls": [
+    {
+      "id": 592,
+      "name": "frillish-male",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/592.png",
+      "types": [
+        "water",
+        "ghost"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2027-01-01T22:14:22.041Z"
+    },
     {
       "id": 10,
       "name": "caterpie",
@@ -116,17 +129,6 @@
       "totalStats": 430,
       "grade": "R",
       "pulledAt": "2026-12-30T10:05:07.141Z"
-    },
-    {
-      "id": 7,
-      "name": "squirtle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 314,
-      "grade": "N",
-      "pulledAt": "2026-12-30T02:48:37.439Z"
     }
   ],
   "pokemon": {
@@ -3252,10 +3254,10 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-10-23T23:33:12.386Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T23:33:12.386Z",
-      "lastPulledAt": "2026-10-23T23:33:12.386Z"
+      "lastPulledAt": "2027-01-01T22:14:22.041Z"
     },
     "593": {
       "id": 593,

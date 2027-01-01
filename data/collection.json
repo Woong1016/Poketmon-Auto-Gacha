@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 420,
-  "updatedAt": "2027-01-01T00:29:06.708Z",
+  "totalPulls": 421,
+  "updatedAt": "2027-01-01T07:33:37.235Z",
   "lastPull": {
-    "id": 606,
-    "name": "beheeyem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/606.png",
+    "id": 833,
+    "name": "chewtle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
     "types": [
-      "psychic"
+      "water"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2027-01-01T00:29:06.708Z"
+    "totalStats": 284,
+    "grade": "N",
+    "pulledAt": "2027-01-01T07:33:37.235Z"
   },
   "pulls": [
+    {
+      "id": 833,
+      "name": "chewtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 284,
+      "grade": "N",
+      "pulledAt": "2027-01-01T07:33:37.235Z"
+    },
     {
       "id": 606,
       "name": "beheeyem",
@@ -117,17 +128,6 @@
       "totalStats": 350,
       "grade": "N",
       "pulledAt": "2026-12-29T22:12:17.123Z"
-    },
-    {
-      "id": 399,
-      "name": "bidoof",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 250,
-      "grade": "N",
-      "pulledAt": "2026-12-29T16:00:16.713Z"
     }
   ],
   "pokemon": {
@@ -4467,6 +4467,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T11:47:51.368Z",
       "lastPulledAt": "2026-10-22T11:47:51.368Z"
+    },
+    "833": {
+      "id": 833,
+      "name": "chewtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/833.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 284,
+      "grade": "N",
+      "pulledAt": "2027-01-01T07:33:37.235Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T07:33:37.235Z",
+      "lastPulledAt": "2027-01-01T07:33:37.235Z"
     },
     "834": {
       "id": 834,

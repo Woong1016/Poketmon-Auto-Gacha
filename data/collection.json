@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2027-01-02T02:45:20.401Z",
+  "totalPulls": 425,
+  "updatedAt": "2027-01-02T09:40:06.074Z",
   "lastPull": {
-    "id": 879,
-    "name": "copperajah",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/879.png",
+    "id": 722,
+    "name": "rowlet",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
     "types": [
-      "steel"
+      "grass",
+      "flying"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2027-01-02T02:45:20.401Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2027-01-02T09:40:06.074Z"
   },
   "pulls": [
+    {
+      "id": 722,
+      "name": "rowlet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2027-01-02T09:40:06.074Z"
+    },
     {
       "id": 879,
       "name": "copperajah",
@@ -116,17 +129,6 @@
       "totalStats": 501,
       "grade": "SR",
       "pulledAt": "2026-12-30T22:58:22.772Z"
-    },
-    {
-      "id": 974,
-      "name": "cetoddle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png",
-      "types": [
-        "ice"
-      ],
-      "totalStats": 334,
-      "grade": "N",
-      "pulledAt": "2026-12-30T17:39:38.283Z"
     }
   ],
   "pokemon": {
@@ -3921,6 +3923,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-26T00:57:50.283Z",
       "lastPulledAt": "2026-09-26T00:57:50.283Z"
+    },
+    "722": {
+      "id": 722,
+      "name": "rowlet",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2027-01-02T09:40:06.074Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T09:40:06.074Z",
+      "lastPulledAt": "2027-01-02T09:40:06.074Z"
     },
     "723": {
       "id": 723,

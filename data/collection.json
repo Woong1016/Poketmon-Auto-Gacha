@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 425,
-  "updatedAt": "2027-01-02T09:40:06.074Z",
+  "totalPulls": 426,
+  "updatedAt": "2027-01-02T16:38:23.409Z",
   "lastPull": {
-    "id": 722,
-    "name": "rowlet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/722.png",
+    "id": 704,
+    "name": "goomy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
     "types": [
-      "grass",
-      "flying"
+      "dragon"
     ],
-    "totalStats": 320,
+    "totalStats": 300,
     "grade": "N",
-    "pulledAt": "2027-01-02T09:40:06.074Z"
+    "pulledAt": "2027-01-02T16:38:23.409Z"
   },
   "pulls": [
+    {
+      "id": 704,
+      "name": "goomy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/704.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2027-01-02T16:38:23.409Z"
+    },
     {
       "id": 722,
       "name": "rowlet",
@@ -117,18 +127,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-31T03:38:01.137Z"
-    },
-    {
-      "id": 967,
-      "name": "cyclizar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/967.png",
-      "types": [
-        "dragon",
-        "normal"
-      ],
-      "totalStats": 501,
-      "grade": "SR",
-      "pulledAt": "2026-12-30T22:58:22.772Z"
     }
   ],
   "pokemon": {
@@ -3858,10 +3856,10 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-09-25T00:12:22.154Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T00:12:22.154Z",
-      "lastPulledAt": "2026-09-25T00:12:22.154Z"
+      "lastPulledAt": "2027-01-02T16:38:23.409Z"
     },
     "705": {
       "id": 705,
